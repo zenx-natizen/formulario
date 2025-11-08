@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactanos</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <div class="contact-form-container">
+        
+        <form class="contact-form" action="https://formsubmit.co/jkrlos0704@gmail.com" method="POST">
+            
+            <input type="hidden" name="_subject" value="Nueva Solicitud de Contacto">
+
+            <h2>Envía una Solicitud</h2>
+
+            <div class="form-group">    
+                <label for="tipo">Tipo de Solicitud</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="" disabled selected>Selecciona un tipo de solicitud</option>
+                    <option value="tecnico">Problemas Técnicos</option>
+                    <option value="cuenta">Recuperación de Cuenta</option>
+                    <option value="reporte">Reportar a un Jugador</option>
+                    <option value="general">Duda General</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="nombre">Nombre de Usuario (VSG ID)</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: TuNombre#TAG" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" placeholder="Describe brevemente tu problema" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Detalla tu problema o duda aquí..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">Enviar Solicitud</button>
+        </form>
+
+    </div>
+    </body>
+</html>
